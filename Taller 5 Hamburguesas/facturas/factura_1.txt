@@ -1,0 +1,9 @@
+Cliente: Pedro Ramirez
+Dirección: Avenida 30 #45-60
+----------------
+corral queso
+            16000
+----------------
+Precio Neto:  16000
+IVA:          3040
+Precio Total: 19040

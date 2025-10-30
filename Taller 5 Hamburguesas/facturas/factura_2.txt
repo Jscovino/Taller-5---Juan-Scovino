@@ -1,0 +1,14 @@
+Cliente: Carlos Rodriguez
+Dirección: Avenida Siempre Viva 742
+----------------
+corral
+            14000
+papas medianas
+            5500
+Combo combo especial
+ Descuento: 0.15
+            18275
+----------------
+Precio Neto:  37775
+IVA:          7177
+Precio Total: 44952

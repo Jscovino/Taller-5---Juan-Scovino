@@ -1,0 +1,11 @@
+Cliente: Laura Morales
+Dirección: Transversal 15 #20-25
+----------------
+corral
+    +queso mozzarella                2500
+    -cebolla
+            16500
+----------------
+Precio Neto:  16500
+IVA:          3135
+Precio Total: 19635
